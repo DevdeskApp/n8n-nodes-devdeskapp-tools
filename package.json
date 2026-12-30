@@ -1,12 +1,15 @@
 {
   "name": "n8n-nodes-devdeskapp",
-  "version": "0.2.0",
-  "description": "n8n node for the DevDesk App API: UPI payment links, GST return JSON, CTC salary, profit and ROAS, webhook signature checks, WhatsApp messages, JSON and text.",
+  "version": "0.3.0",
+  "description": "n8n nodes for DevDesk App: create, issue and track GST and VAT invoices, customers and products, plus UPI payment links, GST return JSON, salary and webhook signature checks.",
   "keywords": [
     "n8n-community-node-package",
     "n8n",
     "devdeskapp",
     "devdesk-app-api",
+    "invoice",
+    "invoicing",
+    "billing",
     "upi",
     "gst",
     "ctc-calculator",
@@ -46,7 +49,8 @@
       "dist/credentials/DevDeskAppApi.credentials.js"
     ],
     "nodes": [
-      "dist/nodes/DevDeskApp/DevDeskApp.node.js"
+      "dist/nodes/DevDeskApp/DevDeskApp.node.js",
+      "dist/nodes/DevDeskInvoices/DevDeskInvoices.node.js"
     ]
   },
   "devDependencies": {
