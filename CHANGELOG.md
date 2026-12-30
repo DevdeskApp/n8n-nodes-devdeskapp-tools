@@ -2,6 +2,19 @@
 
 All notable changes to the `n8n-nodes-devdeskapp` package will be documented in this file.
 
+## [0.3.0] - 2026-12-31
+
+### Added
+- **New node: DevDesk Invoices.** It works with the records you keep in [DevDesk Invoices](https://www.devdeskapp.com/invoices), with the same **DevDesk App API** credential:
+  - **Business**, **Customer** and **Product**: Create, Get, Get Many, Update, Delete. Customers and products also have **Create or Update**, by your own external ID or SKU, so a workflow can run twice without making doubles.
+  - **Invoice**: Create (draft or issued), Get, Get Many with filters, Update a draft, Issue, Record Payment, Void, Delete a draft and Download PDF.
+  - Records can be picked from a searchable list or by ID. **Simplify** returns the ten most useful fields.
+  - Line items can be added by hand, from saved products, or as JSON from an earlier node.
+  - A missing tax rate, amount, filter value or ID stops the node with a message that says what to correct, before the request is sent.
+
+### Unchanged
+- The **DevDesk App** node, its operations, parameters and output are the same as in 0.2.0.
+
 ## [0.2.0] - 2026-12-17
 
 ### Changed
