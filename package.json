@@ -27,7 +27,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/DevdeskApp/n8n-nodes-devdeskapp.git"
+    "url": "git+https://github.com/DevdeskApp/n8n-nodes-devdeskapp-tools.git"
   },
   "scripts": {
     "build": "n8n-node build",
