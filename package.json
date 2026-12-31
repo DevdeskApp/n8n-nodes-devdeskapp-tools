@@ -27,7 +27,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/DevdeskApp/n8n-nodes-devdeskapp.git"
+    "url": "git+https://github.com/DevdeskApp/n8n-nodes-devdeskapp-tools.git"
   },
   "scripts": {
     "build": "n8n-node build",
@@ -55,9 +55,9 @@
   },
   "devDependencies": {
     "@n8n/node-cli": "^1.6.4",
-    "eslint": "9.32.0",
+    "eslint": "10.17.0",
     "n8n-workflow": "^1.120.33",
-    "prettier": "3.6.2",
+    "prettier": "3.10.3",
     "release-it": "^21.1.0",
     "typescript": "5.9.2"
   },
